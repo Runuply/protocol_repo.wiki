@@ -1,3 +1,4 @@
+# 06_Collect_bone_marrow_mononuclear_cells
 * Euthanize a 6-week-old to 8-week-old mice.
 * Dissect the hind limbs to expose the femur and tibia. Remove muscles to isolate bone tissue.
 * Place bone tissue in cold PBS (with PS) in a 3 cm dish to keep it fresh.
