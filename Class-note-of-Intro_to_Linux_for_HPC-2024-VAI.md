@@ -1,4 +1,4 @@
-# Summary of Class Notes
+# Summary of Class Notes Part II
 
 You can also check the GitHub page, [Intro_to_Linux_for_HPC](https://github.com/vari-bbc/Intro_to_Linux_for_HPC/tree/main) or the book page https://vari-bbc.github.io/Intro_to_Linux_for_HPC/index.html
 
@@ -117,3 +117,44 @@ You can also check the GitHub page, [Intro_to_Linux_for_HPC](https://github.com/
 
 ### Canceling Commands
 - Press Control + C to cancel a running command in the terminal.
+
+
+
+---
+# Class Notes Part III
+
+## STAR and Salmon RNA-seq Workflow
+
+1. **Clone RNA-seq Workflow Repository**
+   `git clone https://github.com/vari-bbc/rnaseq_workflow.git rnaseq_workflow_testrun`
+   - Replace "rnaseq_workflow_testrun" with your desired folder name.
+
+2. **Create Symbolic Links for Raw Data**
+   `ln -sr ../../0_fastqs/* ./raw_data`
+
+3. **Extract Species Information**
+   `cat /varidata/research/projects/bbc/versioned_references/2023-05-03_15.28.41_v12/bin/species.tsv | cut -f2-3`
+
+## MultiQC Metrics
+- **% Aligned**: If below 90%, it may indicate incorrect species identification.
+- **% rRNA**: Should be between 0.6% - 0.8%.
+- **% Duplicates**: Less than 70% is acceptable; 40% - 50% is excellent.
+
+## Creating an R Project in RStudio
+Benefits of using an R Project:
+1. **Organized Working Directory**: Keeps project files (R scripts, data, figures) together.
+2. **Automatic Working Directory Setup**: RStudio sets the working directory to the project folder upon opening.
+3. **Reproducibility**: Code and files remain organized for easier result reproduction.
+4. **Version Control Integration**: Supports package development and version control.
+
+## Prefiltering Genes in R
+- **Keep Genes with Total Read Counts ≥ 10**
+   `keep <- rowSums(counts(dds)) >= 10 # counts() is the same as assay(dds, "counts")`
+   `message(str_glue("Keeping {sum(keep)} genes."))`
+   `dds <- dds[keep, ]`
+   `dim(dds)`
+   `dim(se)`
+
+## R Markdown Book
+- Example of converting data to a data frame:
+   `ego_BP_df <- ego_BP |> as.data.frame() |> vs %>%`
