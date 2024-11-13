@@ -11,7 +11,8 @@
   - Sammi Tang (Servier)
   - Lei Wang (Lotus)
 
-# NIH grant
+# NIH grant - NIH Grants Process Primer: Application to Award
+Recode from Youtube https://www.youtube.com/watch?v=dBUN11kETxs
 Explore funded research on RePORT: [https://report.nih.gov/](https://www.youtube.com/redirect?event=live_chat&redir_token=QUFFLUhqbk1kdlNTenZfZFMwZ2hzUldYaDNaVGJ0UDNCd3xBQ3Jtc0tsdk5qQ0xyd2VtdTdBSkJ5bWpMRDlvNmNoWlBic21GRGwxTmN5c0VvNmE4ZzFmMWpPaDc4TGlmQnNidV9ETlk5RXp4WW1INlFVZDFQdzFLOFlOUjlHUnJ6WE4zY3oxNDZKQ1hfU1pFODNoX0JkZDhRWQ&q=https%3A%2F%2Freport.nih.gov%2F)
 
 Previous Webinar https://www.youtube.com/watch?v=OiM3Teq7BDc
