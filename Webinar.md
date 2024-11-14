@@ -50,4 +50,6 @@ If you don't see your program on our sample applications page [https://grants.ni
 
 🔎Explore the peer review process: [https://grants.nih.gov/grants-process...](https://www.youtube.com/redirect?event=live_chat&redir_token=QUFFLUhqbnc3U2E4VENvdlg4U3JqMXhvQzhva3pfMm16Z3xBQ3Jtc0ttRk93eElZM2lHdHJGZWhMTkRGTHFvOGZZQmtKcmpQai1ZaDh1dGZvZVRUbmd1ZGtFV3M2aDM2aE0xZWE0UDlhM3pNcGFURUZaUlNUNXc0UTg1Yk5kYTQ4YVA0NUtBTFhMQUZxc3VZNkxDS2tZODVENA&q=https%3A%2F%2Fgrants.nih.gov%2Fgrants-process%2Freview%2Ffirst-level)
 
+📧 Subscribe to stay updated on NIH grants news! OER Listservs and RSS Feeds [https://grants.nih.gov/news-events/su...](https://www.youtube.com/redirect?event=live_chat&redir_token=QUFFLUhqbXJkd1RnTUxIT2RjaFpwS1BMaVVwSFF0TzhEUXxBQ3Jtc0treFlSTS03LTJnZ08xOEN6VFVoV0lfMHVmemxDY1FwRlZldUhpQTBtTjRNRTFMenVsWEFnaUFDX0hRZ2F6UEN5cF9saGU3QVFqRXlSb0owYWhNNnFSdE1ZUEpmbXdZcDBGR0tGa3RJeUpySzVrcHRETQ&q=https%3A%2F%2Fgrants.nih.gov%2Fnews-events%2Fsubscribe-follow%2Femail-updates-and-rss-feeds)
+
 
