@@ -1,9 +1,9 @@
 # Color code
-https://colorkit.co
+https://colorkit.co 
 https://encycolorpedia.com/add8e6#google_vignette
 
 
-My favourite Color code
+My favorite Color code
 
 “#ca0020", "#d2dae2","#0571b0"
 
