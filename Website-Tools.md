@@ -1,6 +1,6 @@
 # Color code
-https://colorkit.co 
-https://encycolorpedia.com/add8e6#google_vignette
+1. https://colorkit.co 
+2. https://encycolorpedia.com/add8e6#google_vignette
 
 
 My favorite Color code
