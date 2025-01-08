@@ -7,3 +7,7 @@ In Linux, the `who` command is used to display information about the users curre
 ## ssh  access to HPC from terminal
 `ssh ye.liu@access.hpc.vai.org`
 `qsub -I -l walltime=20:00:00 -l nodes=1:ppn=28` ### request an interactive node
+
+## load module
+use this e.g. to search the tool, `module av -w 1 bbc2 2>&1| grep 'fastqc'`,
+then load it, `module load # bbc2/samtools/samtools-1.17`.
