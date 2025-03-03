@@ -46,3 +46,8 @@ Hopefully, this makes sense. Let me know if you have any more questions.
 
 Regards,  
 Jason
+
+
+Hi Ye, you would load the RClone module 'module load VARI/rclone' and then run 'rclone config' which should give you an interactive prompt to setup a connection to the bucket https://rclone.org/commands/rclone_config/. Then you can use rclone copy to copy the data https://rclone.org/commands/rclone_copy/. The destination will be then name that you setup for the bucket in the config followed with any specific path in the bucket you'd like (ie. rclone copy /varidata/research/instruments/microct/... yang_s3_archive:/microct/ ). 
+
+-Jason
