@@ -12,6 +12,10 @@ Please complete this short list of tasks before the event to ensure a smooth exp
 4. Download the workshop data bundle (~8 GB): [visium_hd_workshop_v1.4.zip](https://cf.10xgenomics.com/supp/spatial-exp/analysis-workshop/visium_hd_workshop_v1.4.zip)
 5. Have a google account and be able to open [Colab](https://colab.research.google.com/). Optional but recommended: upgrade to Colab Pro (no cost for students and educators). 
 6. Fill out the pre-workshop survey: [pre-workshop survey](https://10xgenomics.co1.qualtrics.com/jfe/form/SV_e8O8eeI9SG3gQ98) 
+Here is the [agenda](https://www.10xgenomics.com/analysis-guides/workshop-visium-hd-analysis) for the workshop. We are looking forward to seeing you at the workshop!
+
+Kind regards,
+Divya
 
 🧪 Key Technical Notes
 1. Visium HD Technology
@@ -53,7 +57,28 @@ Explore community-developed tools for further analysis.
 Check literature citations.
 Review GitHub activity and issue tracking.
 
-* Analysis Frameworks
+* Analysis Frameworks with 10x tools
+* Analysis Framework with 10x Tools
+
+1. Navigate to https://cloud.10xgenomics.com (10x Genomics Cloud). The basic tier is free if you don't need to store data indefinitely; note that uploaded and analyzed data are retained only for a limited time. On the home page click **Go to Cloud Analysis**, then select **Create New Project**. Running the analysis can take some time, so ensure your FASTQ files and image files are ready. The image should include the H&E staining and the region of interest marked with dotted lines for Visium HD.
+2. The output will include a `.cloupe` file, which you can open with Loupe Browser (v9.0.0).
+2.1. When identifying clusters, you can start with K‑means clustering. We chose 7 clusters; graph‑based clustering may yield more clusters but their biological identity may be uncertain.
+2.2. In the **Features** section, upload your marker list (in CSV format) or manually input markers. For example, here is the marker list we used:
+Name | List
+--- | ---
+CEACAM6 | Tumor
+NKD1 | Tumor
+KRT23 | Tumor
+ECGBP | Goblet Cells
+
+
+
+
+
+
+
+
+* Analysis Frameworks of 3rd party tools
 1. stLearn, Squidpy, cell2location, StarDist for segmentation and integration.
 2. SPIRAL, STalign, PRECAST for multi-sample alignment.
 3. Banksy, Covet, Niche-DE for niche and spatial cluster analysis.
@@ -68,7 +93,3 @@ https://www.10xgenomics.com/analysis-guides
 
 
 
-Here is the [agenda](https://www.10xgenomics.com/analysis-guides/workshop-visium-hd-analysis) for the workshop. We are looking forward to seeing you at the workshop!
-
-Kind regards,
-Divya
