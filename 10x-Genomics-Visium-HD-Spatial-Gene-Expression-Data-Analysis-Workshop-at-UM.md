@@ -64,4 +64,5 @@ Navigate to https://cloud.10xgenomics.com/ (10x Genomics Cloud). The basic tier 
 - [10x Genomics Analysis Guides](https://www.10xgenomics.com/analysis-guides)
 
 ## More info
+[tutorial-visium-hd-multi-sample-python-colab](https://www.10xgenomics.com/analysis-guides/tutorial-visium-hd-multi-sample-python-colab)
 [Visium_HD_multi_sample_comparison_python.ipynb](https://colab.research.google.com/github/10XGenomics/analysis_guides/blob/main/Visium_HD_multi_sample_comparison_python.ipynb#scrollTo=jAuMkRHT04U4)
