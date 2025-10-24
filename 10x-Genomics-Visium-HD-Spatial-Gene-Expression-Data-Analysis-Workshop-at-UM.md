@@ -20,34 +20,45 @@ Each slide has 2 × 2 µm barcoded squares, often binned to 8 × 8 µm to improv
 Oocytes (~70–80 µm diameter) may span multiple bins.
 Read 1: UMI + Barcode
 Read 2: Probe sequence (LHS/RHS) + transcript (HD 3’ probe).
+
 2. Input Images for Space Ranger
 CytAssist image → alignment reference
 Brightfield H&E image → morphology
 Visium HD image → sequencing barcode capture
+
 ⚙️ Data Processing with Space Ranger
 Cell Segmentation Workflow
 Two-step process:
 Nuclei detection from background.
 Barcode grouping around each nucleus to assign Cell IDs.
+
 Each nucleus defines a “cell bin,” with available bin sizes (2 µm, 8 µm, 16 µm, or custom).
 Segmentation uses high-resolution microscope images.
-Running Space Ranger
+
+* Running Space Ranger
+
 Option 1: 10x Cloud Analysis — [cloud.10xgenomics.com/cloud-analysis](https://cloud.10xgenomics.com/cloud-analysis)
 Option 2: Local Linux system
 For large files, use the command-line uploader.
-🧩 Downstream & Community Tools
+
+* 🧩 Downstream & Community Tools
+
 Quality Control
 Manual alignment check.
 Explore community-developed tools for further analysis.
-Tool Selection Tips
+
+* Tool Selection Tips
+
 Check literature citations.
 Review GitHub activity and issue tracking.
-Analysis Frameworks
+
+* Analysis Frameworks
 stLearn, Squidpy, cell2location, StarDist for segmentation and integration.
 SPIRAL, STalign, PRECAST for multi-sample alignment.
 Banksy, Covet, Niche-DE for niche and spatial cluster analysis.
 LIANA, CellPhoneDB, stLearn for cell–cell interaction analysis.
 SPATA2 and stLearn also support trajectory inference.
+
 📘 Further Reading
 10x Genomics official guides:
 https://www.10xgenomics.com/analysis-guides
