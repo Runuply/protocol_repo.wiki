@@ -38,6 +38,7 @@ Segmentation uses high-resolution microscope images.
 * Running Space Ranger
 
 Option 1: 10x Cloud Analysis — [cloud.10xgenomics.com/cloud-analysis](https://cloud.10xgenomics.com/cloud-analysis)
+
 Option 2: Local Linux system
 For large files, use the command-line uploader.
 
