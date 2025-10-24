@@ -53,11 +53,11 @@ Check literature citations.
 Review GitHub activity and issue tracking.
 
 * Analysis Frameworks
-1.stLearn, Squidpy, cell2location, StarDist for segmentation and integration.
-2.SPIRAL, STalign, PRECAST for multi-sample alignment.
-3.Banksy, Covet, Niche-DE for niche and spatial cluster analysis.
-4.LIANA, CellPhoneDB, stLearn for cell–cell interaction analysis.
-5.SPATA2 and stLearn also support trajectory inference.
+1. stLearn, Squidpy, cell2location, StarDist for segmentation and integration.
+2. SPIRAL, STalign, PRECAST for multi-sample alignment.
+3. Banksy, Covet, Niche-DE for niche and spatial cluster analysis.
+4. LIANA, CellPhoneDB, stLearn for cell–cell interaction analysis.
+5. SPATA2 and stLearn also support trajectory inference.
 
 📘 Further Reading
 10x Genomics official guides:
