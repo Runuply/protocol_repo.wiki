@@ -73,3 +73,5 @@ Navigate to https://cloud.10xgenomics.com/ (10x Genomics Cloud). The basic tier 
 [example of space ranger](https://cf.10xgenomics.com/samples/spatial-exp/4.0.1/Visium_HD_Human_Colon_Cancer/Visium_HD_Human_Colon_Cancer_web_summary.html)
 
 [workshop data set from 10x](https://www.10xgenomics.com/datasets/visium-hd-cytassist-gene-expression-libraries-of-human-crc-v4)
+
+[GSEA_of_the_colorectal_tumor_microenvironment.ipynb](https://colab.research.google.com/github/10XGenomics/analysis_guides/blob/main/GSEA_of_the_colorectal_tumor_microenvironment.ipynb#scrollTo=qwHysLNacT0b)
