@@ -41,6 +41,9 @@ Please complete this short list of tasks before the event to ensure a smooth exp
 Each nucleus defines a “cell bin” (2 µm, 8 µm, 16 µm, or custom).
 
 ---
+## Analysis Framework with 10x Tools 
+
+Navigate to https://cloud.10xgenomics.com/ (10x Genomics Cloud). The basic tier is free if you don't need to store data indefinitely; note that uploaded and analyzed data are retained only for a limited time. On the home page click Go to Cloud Analysis, then select Create New Project. Running the analysis can take some time, so ensure your FASTQ files and image files are ready. The image should include the H&E staining and the region of interest marked with dotted lines for Visium HD. The output will include a .cloupe file, which you can open with Loupe Browser (v9.0.0). 2.1. When identifying clusters, you can start with K‑means clustering. We chose 7 clusters; graph‑based clustering may yield more clusters but their biological identity may be uncertain. 2.2. In the Features section, upload your marker list (in CSV format) or manually input markers. For example, here is the marker list we used:
 
 ### Marker List
 
@@ -55,3 +58,6 @@ Each nucleus defines a “cell bin” (2 µm, 8 µm, 16 µm, or custom).
 
 ## 📘 Further Reading
 - [10x Genomics Analysis Guides](https://www.10xgenomics.com/analysis-guides)
+
+## More info
+[Visium_HD_multi_sample_comparison_python.ipynb](https://colab.research.google.com/github/10XGenomics/analysis_guides/blob/main/Visium_HD_multi_sample_comparison_python.ipynb#scrollTo=jAuMkRHT04U4)
