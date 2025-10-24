@@ -53,6 +53,7 @@ Check literature citations.
 Review GitHub activity and issue tracking.
 
 * Analysis Frameworks
+
 stLearn, Squidpy, cell2location, StarDist for segmentation and integration.
 SPIRAL, STalign, PRECAST for multi-sample alignment.
 Banksy, Covet, Niche-DE for niche and spatial cluster analysis.
