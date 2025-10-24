@@ -57,7 +57,6 @@ Explore community-developed tools for further analysis.
 Check literature citations.
 Review GitHub activity and issue tracking.
 
-* Analysis Frameworks with 10x tools
 * Analysis Framework with 10x Tools
 
 1. Navigate to https://cloud.10xgenomics.com (10x Genomics Cloud). The basic tier is free if you don't need to store data indefinitely; note that uploaded and analyzed data are retained only for a limited time. On the home page click **Go to Cloud Analysis**, then select **Create New Project**. Running the analysis can take some time, so ensure your FASTQ files and image files are ready. The image should include the H&E staining and the region of interest marked with dotted lines for Visium HD.
