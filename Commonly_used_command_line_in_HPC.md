@@ -10,6 +10,7 @@ In Linux, the `who` command is used to display information about the users curre
 `qsub -I -l walltime=20:00:00 -l nodes=1:ppn=28` ### run an interactive node--old pbs no need now.
 
 `srun -n 8 --time=2:00:00 --pty bash -i` # run an interactive node
+
 `squeue -u ye.liu --format="%.10i %.10P %.40j %.10u %.5T %.10M %.5D %R"` # show the NAME in full length 
 
 ## load module
