@@ -16,3 +16,6 @@ In Linux, the `who` command is used to display information about the users curre
 ## load module
 use this e.g. to search the tool, `module av -w 1 bbc2 2>&1| grep 'fastqc'`,
 then load it, `module load # bbc2/samtools/samtools-1.17`.
+
+## run a R script 
+` Rscript /home/ye.liu/yang-secondary/ye/project/export_upregulated_TE.R` # example
